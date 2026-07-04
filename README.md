@@ -1,6 +1,6 @@
 # oneXRD
 
-![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
+![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)
 
 An intuitive, extensible, and open-source software for powder X-ray Diffraction (XRD) analysis.
 
